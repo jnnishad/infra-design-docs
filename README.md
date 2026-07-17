@@ -52,15 +52,3 @@ than any individual section's format:
 <!-- test commit 2026-03-18T18:20:02 -->
 
 <!-- test commit 2026-06-10T13:16:25 -->
-
-<!-- JN -->
-
-<!-- JN -->
-
-<!-- JN -->
-
-<!-- JN -->
-
-<!-- JN -->
-
-<!-- JN -->
